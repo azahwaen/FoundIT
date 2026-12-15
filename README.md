@@ -42,6 +42,4 @@ Aplikasi rekomendasi rute terpendek berbasis Java Swing yang membantu pengguna m
 - **Skalar** = skor dihitung sebagai `jarak × faktor kepadatan`.
 
 ## Dibuat oleh
-Nama : Azahwa Ezarmei Narita
-NPM : 140810250044
-Kelas : C
+Azahwa Ezarmei Narita | 140810250044
